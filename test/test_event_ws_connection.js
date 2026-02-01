@@ -96,7 +96,7 @@ describe('Event Websocket', function() {
         done(new Error('Should not be open.'));
       });
       socket.on('error', function(err) {
-        assert.equal(err.message, 'unexpected server response (404)');
+        assert.ok(err.message.includes('404'), 'Expected 404 error, got: ' + err.message);
         done();
       });
     });
@@ -109,7 +109,7 @@ describe('Event Websocket', function() {
         done(new Error('Should not be open.'));
       });
       socket.on('error', function(err) {
-        assert.equal(err.message, 'unexpected server response (404)');
+        assert.ok(err.message.includes('404'), 'Expected 404 error, got: ' + err.message);
         done();
       });
     });
@@ -189,7 +189,7 @@ describe('Event Websocket', function() {
         done(new Error('Should not be open.'));
       });
       socket.on('error', function(err) {
-        assert.equal(err.message, 'unexpected server response (400)');
+        assert.ok(err.message.includes('400'), 'Expected 400 error, got: ' + err.message);
         done();
       });
     });

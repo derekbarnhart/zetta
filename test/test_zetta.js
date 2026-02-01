@@ -591,7 +591,7 @@ describe('Zetta', function() {
         var port = z.httpServer.server.address().port;
         var ws = new WebSocket('ws://localhost:' + port + '/events');
         ws.once('error', function(err) {
-          assert.equal(err.message, 'unexpected server response (500)');
+          assert.ok(err.message.includes('500'), 'Expected 500 error, got: ' + err.message);
           done();
         })
       });
