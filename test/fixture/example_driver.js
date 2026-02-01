@@ -85,7 +85,7 @@ TestDriver.prototype.streamBar = function(stream) {
 
 TestDriver.prototype.incrementFooBar = function(stream) {
   this._fooBar++;
-  var buf = new Buffer([this._fooBar]);
+  var buf = Buffer.from([this._fooBar]);
   this._streamFooBar.write(buf);
 }
 

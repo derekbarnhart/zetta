@@ -90,7 +90,7 @@ describe('EventSocket', function() {
     })
 
     var msg = { type: 'subscribe', topic: 'Detroit/led/1234/state', limit: 10};
-    ws.emit('message', new Buffer(JSON.stringify(msg)));
+    ws.emit('message', Buffer.from(JSON.stringify(msg)));
   })
 
   it('should not fail when sending null object with streamEnabled=true', function(done) {

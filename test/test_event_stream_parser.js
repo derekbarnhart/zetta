@@ -79,7 +79,7 @@ describe('Event Stream Parser', function() {
       done();
     });
 
-    parser.add(new Buffer(JSON.stringify(message)));
+    parser.add(Buffer.from(JSON.stringify(message)));
   })
 
   it('should emit error for invalid message type when parsing buffer', function(done) {
@@ -89,7 +89,7 @@ describe('Event Stream Parser', function() {
       done();
     });
 
-    parser.add(new Buffer(JSON.stringify(message)));
+    parser.add(Buffer.from(JSON.stringify(message)));
   })
 
   it('should emit error for invalid JSON when parsing buffer', function(done) {
@@ -98,7 +98,7 @@ describe('Event Stream Parser', function() {
       done();
     });
 
-    parser.add(new Buffer('some text'));
+    parser.add(Buffer.from('some text'));
   })
 
 });

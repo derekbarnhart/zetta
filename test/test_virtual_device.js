@@ -233,7 +233,7 @@ describe('Virtual Device', function() {
 
     it('should implement .createReadStream() for binary stream', function(done) {
       vdevice.createReadStream('foobar').on('data', function(buf) {
-        assert.deepEqual(buf, new Buffer([1]));
+        assert.deepEqual(buf, Buffer.from([1]));
         done();
       });
       setTimeout(function(){
@@ -297,7 +297,7 @@ describe('Virtual Device', function() {
       var recv = 0;
       vdevice.streams.foobar.on('data', function(data) {
         recv++;
-        assert.deepEqual(data, new Buffer([recv]));
+        assert.deepEqual(data, Buffer.from([recv]));
       });
 
       setTimeout(function() {
