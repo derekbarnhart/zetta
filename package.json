@@ -3,6 +3,9 @@
   "version": "1.6.0",
   "description": "An API-first, open source software platform for the Internet of Things. http://zettajs.org",
   "main": "zetta_runtime.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "api-media-type": "^0.1.0",
     "argo": "^1.0.0",
@@ -21,7 +24,7 @@
     "spdy-fixes": "^4.0.5",
     "strftime": "^0.10.0",
     "titan": "^1.1.0",
-    "uuid": "^3.3.2",
+    "uuid": "^9.0.1",
     "ws": "^8.18.0",
     "zetta-auto-scout": "^1.0.0",
     "zetta-device": "^1.0.0",
@@ -33,10 +36,10 @@
     "zetta-streams": "^1.0.0"
   },
   "devDependencies": {
-    "memdown": "^3.0.0",
-    "mocha": "^5.2.0",
+    "memdown": "^6.1.1",
+    "mocha": "^10.8.2",
     "portscanner": "^2.2.0",
-    "supertest": "^3.3.0",
+    "supertest": "^7.0.0",
     "zetta-cluster": "^6.4.1"
   },
   "scripts": {
